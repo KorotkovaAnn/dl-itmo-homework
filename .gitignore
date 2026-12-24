@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.git/
+
+itmo_dl_course/
+
+# PyTorch
+data/
+lightning_logs/
+*.ckpt
